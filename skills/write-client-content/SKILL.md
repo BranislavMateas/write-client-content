@@ -6,12 +6,10 @@ description: "Write and revise client articles, personal blog posts, and SEO lan
 # Client Content
 
 Turn the active project's client knowledge into publication-ready writing.
-Perform this workflow directly in the current conversation using the agent's
-existing file-reading, search, and writing tools.
-
-This is an instruction-only skill. Do not run scripts or generated code to load
-sources, count characters, validate drafts, or render output. Do not install
-packages or launch another model, application pipeline, or API client.
+This is an instruction-only skill: run the whole workflow in the current
+conversation with the agent's own file-reading, search, and writing tools.
+Loading sources, estimating length, reviewing, and formatting all happen by
+reading and writing, with no scripts, packages, other models, or API clients.
 
 ## Language
 
@@ -26,9 +24,8 @@ Follow applicable project instructions. Read relevant client documents when more
 context is needed: brand guidelines, audience descriptions, product or service
 details, voice profiles, knowledge notes, and approved content examples.
 
-Use the active project as the source of client identity. Do not import a default
-company, author, industry, audience, or tone. Keep different clients' material
-separate. If several clients are present and the intended client is unclear,
+Take client identity (company, author, industry, audience, tone) only from the
+active project. Keep different clients' material separate. If several clients are present and the intended client is unclear,
 ask which one to use.
 
 Resolve the topic, audience, content type, language, author, offer, and purpose.
@@ -41,8 +38,7 @@ For OKF, read the Markdown concepts directly and use their frontmatter to
 distinguish knowledge from scaffolding. Exclude `index.md`, `log.md`, types
 `Index`, `Log`, `Template`, `Example`, and types beginning with `_`.
 Read the complete selected bundle when it fits the available context. If it
-does not fit, select relevant concepts and state that limitation. Do not claim
-to have read material that was truncated or unavailable. An OKF bundle is optional.
+does not fit, select relevant concepts and name exactly what you did not read. An OKF bundle is optional.
 
 ## Prepare the argument
 
@@ -73,7 +69,7 @@ Distinguish established facts from opinions and uncertain claims.
 For personal writing, use documented experience and opinions supplied by the
 author. If the author's position is needed but missing, ask a few specific
 interview questions. Seek concrete examples, lessons, disagreements, and reader
-advice. Do not invent first-person stories to fill a gap. Continue independent
+advice. Continue independent
 research while waiting for answers.
 
 Research when requested or when current claims need verification. Use available
@@ -83,13 +79,13 @@ An instruction to research and write already authorizes use of the findings.
 If research tools are unavailable, identify claims that still need verification.
 
 Use internal links when requested or required by the client's content rules.
-Use exact URLs from an approved inventory or verified research. Never construct
-a plausible URL or add a link only to promote an old article. Usually zero to
-two relevant internal links are sufficient.
+Use exact URLs from an approved inventory or verified research, and link only
+where it helps the surrounding sentence. Usually zero to two relevant internal
+links are sufficient.
 
 Keep internal operating notes and confidential material out of public content.
-Do not present an old event or project as recent. Use previous experience as
-brief support unless the request is for a reflection or case study.
+Date past events and projects accurately. Use previous experience as brief
+support unless the request is for a reflection or case study.
 
 ## Write the draft
 
@@ -142,9 +138,8 @@ Review the completed draft against the brief and client rules:
 - Does each link use an exact approved URL and help its surrounding sentence?
 - Does the draft meet the requested structure, keyword use, and length target?
 
-Make targeted revisions for each issue. Cut secondary sections and repetition
-when shortening. Add supported substance when expanding. Do not generate another
-generic version instead of fixing the identified problems.
+Fix each identified issue in place with a targeted revision. Cut secondary
+sections and repetition when shortening. Add supported substance when expanding.
 
 Use up to three revision passes. If requirements conflict or a check remains
 unresolved, identify the issue instead of calling the draft ready. Distinguish
@@ -153,8 +148,8 @@ editorial review from exact measurements or checks unavailable in the host.
 ## Deliver
 
 Return the article in the conversation unless the user or project requests files.
-Use the requested format. Markdown is the default. Do not require intermediate
-JSON, a fixed output directory, or an HTML export.
+Use the requested format. Markdown is the default, delivered directly with no
+intermediate JSON, fixed output directory, or HTML export.
 
 When HTML is requested, write the HTML directly. Use semantic headings,
 paragraphs, lists, and exact approved link targets. Escape literal text and
