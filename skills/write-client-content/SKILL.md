@@ -101,6 +101,7 @@ For a blog article:
 - Use lists only when they help the reader.
 - Use short sentences, active voice, and familiar words. Explain unfamiliar terms.
 - Avoid padding, repeated conclusions, marketing filler, and unsupported superlatives.
+- Vary sentence rhythm and avoid formulaic AI patterns such as habitual groups of three or repeated "not X, but Y" contrasts.
 - Avoid em dashes unless the client's style explicitly calls for them.
 
 For a strict SEO landing page, use this preset only when the request or client
